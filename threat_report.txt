@@ -1,0 +1,13 @@
+THREAT DETECTION REPORT
+Generated: 2026-05-16 12:33:53.342681
+Threats found: 3
+
+[HIGH] Brute Force Attack — IP: 192.168.1.105
+Detail: 5+ failed login attempts detected
+
+[MEDIUM] Directory Scanning — IP: 203.45.67.89
+Detail: Scanning 4 different paths
+
+[LOW] Unusual Login Time — IP: 10.0.0.45
+Detail: Successful login at odd hour — 3:00 AM
+
